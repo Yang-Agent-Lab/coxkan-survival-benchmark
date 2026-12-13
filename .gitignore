@@ -1,0 +1,24 @@
+# Data, checkpoints & private manuscript drafts
+data/
+models/
+checkpoints/
+results/
+outputs/
+experiments/
+manuscript/
+*.pt
+*.pth
+*.ckpt
+*.csv
+*.tsv
+*.parquet
+*.xlsx
+*.rds
+*.h5
+*.pdf
+*.docx
+__pycache__/
+*.pyc
+.DS_Store
+.scratch/
+logs/
